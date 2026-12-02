@@ -33,7 +33,7 @@ The listed Census tracts associated with Pelham Gardens are:
 
 The following map highlights Pelham Gardens and its geographic boundaries within the Bronx.
 
-![Pelham Gardens Spotlight Map](images/pelhamgardens-spotlight.png)
+![Pelham Gardens Spotlight Map](images/pelham-gardens-spotlight.png)
 
 ## Demographic Profile and Background
 
