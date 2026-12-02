@@ -1,20 +1,31 @@
-# Welcome to Pelham Gardens
+# Pelham Gardens
 
-### Exploring Our Neighborhood Through Data
+*An exploration of economic opportunity and neighborhood conditions*
 
-Pelham Gardens is a neighborhood in the Bronx, New York City. This project explores the neighborhood through geographic data, visualizations, and statistical analysis.
+## Neighborhood at a Glance
 
-Our goal is to better understand the neighborhood by examining patterns in the data and presenting our findings through maps and interactive visualizations.
+Pelham Gardens is a residential neighborhood in the northeast Bronx, New York City. Its official Neighborhood Tabulation Area (NTA) designation is BX1103.
 
----
+| Category | Information |
+|---|---|
+| Borough | Bronx, New York City |
+| Official NTA | BX1103 |
+| ZIP Code | 10469 |
+| 2020 Census Population | 29,402 |
+| Community Districts | Bronx 11 (52.9%) and Bronx 12 (47.1%) |
 
-## Explore the Project
+### Census Tracts
 
-### About the Neighborhood
-Learn about Pelham Gardens, its location, and the geographic areas included in our research.
+The listed Census tracts associated with Pelham Gardens are:
 
-### Maps and Visualizations
-Explore geographic maps and visual representations of our data.
+- 031000
+- 031200
+- 031400
+- 031600
+- 031800
+- 032600
+- 034400
+- 034800
+- 035000
+- 036000
 
-### Data and Analysis
-Discover the datasets, methods, and statistical analysis used throughout the project.
