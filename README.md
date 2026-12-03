@@ -5,7 +5,6 @@ Pelham Gardens is a residential neighborhood in the northeast Bronx, New York Ci
 
 |---|---|
 | Borough | Bronx, New York City |
-| Official NTA | BX1103 |
 | ZIP Code | 10469 |
 | 2020 Census Population | 29,402 |
 | Community Districts | Bronx 11 (52.9%) and Bronx 12 (47.1%) |
@@ -46,9 +45,6 @@ The population of Pelham Gardens from 2020-2024 is listed as 27,832 according to
 
 Pelham Gardens has a long history dating back to when the area was part of Westchester County before becoming part of New York City. The neighborhood developed from a more rural area into a residential community, with many one- and two-family homes built during the mid-20th century.
 
-### Census Tracts: 
-
-The listed census tracts include 031000, 031200, 031400, 031600, 031800, 032600, 034400, 034800, 035000, and 036000.
 
 ### Notable Institutions:  
 
