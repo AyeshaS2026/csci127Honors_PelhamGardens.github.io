@@ -66,3 +66,16 @@ Intergenerational economic mobility is defined by how the economic status of a c
 
 The Bronx contains many neighborhoods with stronger or weaker economic outcomes due to different circumstances and environments. The median household income in the Bronx is $51,360, but median household income ranges from $6,152 to $250, 001 across different areas. The southeastern part of the Bronx has higher-income areas whereas lower-income areas are more common in the southwestern Bronx (BestNeighborhood, n.d.).  Pelham Gardens and Pelham Parkway-Van Nest, which are in the Bronx, have lower poverty rates than some neighborhoods that are further west and south. The poverty rate identified by the NYC Department of Health and Mental Hygiene  is 12.5% in Pelham Gardens and 18.3% in Pelham Parkway-Van Nest. This is compared to 45.8% in Claremont Village-Claremont East 45% in West Farms and 40% in Belmont (NYCDOHAH, 2020). These differences are linked to diversity in housing, investment and historical development of neighborhoods (some of the most intense controversies), throughout the Bronx. Opportunity in the Bronx has been shaped by many historical factors such as the 1930’s redlining (a discriminatory practice where banks and insurance companies refused to give loans or mortgages to people living in specific neighborhoods based on their race or ethnicity) which classified Bronx neighborhoods as “declining” or “hazardous” making it more difficult for residents to get mortgages and liming investment in these communities (NYCDOHAH, 2021). Public housing also became a part of the Bronx’s housing system such as the Pelham Parkway Houses (completed in 1950) that provide affordable housing in Pelham Parkway. The Bronx later experienced housing disinvestment with fires, abandonment and the loss of about 100,000 housing units between 1970 and 1981 (Metropolitics, 2026). In addition construction of the Cross Bronx Expressway displaced 40,000 residents and disrupted established communities. After the mass displacement of many residents in the Bronx, in addition to the divestment in infrastructure, the Bronx has struggled with regard to economic stability. In order to address these economic disparities, there has been recent state legislation that attempts to target the Bronx, promoting economic growth and revitalization of infrastructure. For example, the Bronx and in specific, the neighborhood of Greater Morris Park was recently awarded $20 million from the NY state government as part of the Downtown Revitalization Initiative (DRI). These legislative decisions target community building and social infrastructure, which will allow for future economic growth through education and enhanced opportunity for youth in the borough. 
 
+Summary Statistics for kfr_pooled_pooled_p25 - Pelham Gardens:
+
+|---|---|
+| count | 10.0000 |
+| mean  | 0.4763  |
+| std   | 0.0751  |
+| min   | 0.3746  |
+| 25%   | 0.4074  |
+| 50%   | 0.4934  |
+| 75%   | 0.5251  |
+| max   | 0.6038  |
+
+Name: kfr_pooled_pooled_p25, dtype: float64
