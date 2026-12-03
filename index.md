@@ -74,4 +74,35 @@ The Bronx contains neighborhoods with vastly different economic outcomes, with m
 | 75%   | 0.5251  |
 | max   | 0.6038  |
 
+![Mobility Outcomes Plot](MobdDstribNYC.png)
+
+This histogram addresses the distribution of economic mobility outcomes of adults in all the Census tracts in New York City, with the dotted line denoting the mean outcome of Pelham Gardens. It is seen from the general distribution of the city that there is a concentration of most of the urban tracts towards lower income ranks, indicating income disparity within all the boroughs of the city. However, the mean of 0.48 of Pelham Gardens appears on the right side of the city's general distribution. This clearly implies that the children brought up in lower income brackets in Pelham Gardens end up having higher adult income ranks than the city average.
+
+
+
+![Mobility Outcomes Plot](MobdDstribBronx.png)
+
+This histogram represents the distribution of mobility outcomes across the Bronx with the borough-wide average and Pelham Gardens highlighted against this baseline. The distribution of the borough wide average is highly skewed towards low upward mobility, with a mean of 0.40. But the line for Pelham Gardens, which is marked at 0.48, makes this tract clearly better than the borough-wide average. Through this figure, the sharp contrasts within the Bronx become evident as while substantial parts of the Bronx suffer from the legacy of economic inertia and historical disinvestment through mid-century redlining. Pelham Gardens serves as a territory of upward mobility.
+
+
+![Mobility Outcomes Plot](MMRNeighborhoods.png)
+
+This bar graph represents Pelham Gardens mean mobility rank in comparison to neighboring neighborhoods. According to the graph, Pelham Gardens has a good mean of 0.4763, making it the second best in the sample after Riverdale-Spuyten Duyvil with a mean of 0.0572 and is far better than the reference mean of the Borough of Bronx (0.4049). As far as performance when compared to its neighbors is concerned, Pelham Gardens is better than Pelham Parkway (0.4463) and Allerton, but different from low mobility areas like Belmont (0.3787) and Longwood (0.3480).
+
+![Mobility Outcomes Plot](EcoMobTracts.png)
+
+This bar graph represents economic mobility outcome by Census Tract in Pelham Gardens. The chart displays the economic mobility scores for each of the ten Census tracts in the neighborhood listed from the lowest score to the highest score. It also includes reference lines for the Pelham Gardens mean of 0.4763 and the Bronx borough mean of 0.4049. The picture shows that most of the Pelham Gardens tracts are above the Bronx average, which supports the idea that the neighborhood has a general advantage when it comes to moving up economically. However there is a difference between the tracts with scores going as low as 0.3746 in Tract 34800 and as high as 0.6038 in Tract 31400. This difference shows that in a neighborhood with similar homes and lower-density housing there are still small areas with better opportunities, block, by block.
+
+
+
+![Mobility Outcomes Plot](MobOutcomes.png)
+
+This box plot shows the mobility outcomes across Pelham Gardens and focus neighborhoods.The box plot shows that Pelham Gardens has a score that is relatively high close to 0.4934. There is also a spread between the upper and lower quartiles. This variation inside the data has a deviation of 0.0751. This happens because there are types of housing in the ten tracts of Pelham Gardens. These include family homes that are separate and also apartment buildings that have more than one family. When looking at the dashed line that represents the average for the Bronx, which's 0.4049 Pelham Gardens is above that line. Pelham Gardens is higher than the average for the Bronx. One area called Riverdale-Spuyten Duyvil is higher. Pelham Gardens is better than areas like Pelham Parkway and Allerton. It is very different from areas with mobility, like Longwood.
+
+
+
+![Mobility Outcomes Plot](Heatmap.png)
+
+This geographic color coded scatter map represents economic mobility across Census tracts in the Bronx, plotting each tract by latitude and longitude with a color scale indicating adult income rank outcomes.The geographic color coded scatter map below shows economic mobility for tracts in the Bronx based on their location and adult income rank outcomes. The map clearly shows that there is a spatial gap in the Bronx when it comes to economic mobility scores. The tracts which show a higher mobility score are mapped in green and they are found in northern neighborhoods including Riverdale and Pelham Gardens. Meanwhile, the tracts in central and southern areas of the Bronx have shifted towards yellow and red to indicate lower mobility scores in areas such as Longwood. Within Pelham Gardens, the ten tracts identified in the map are located in the high-opportunity area in green and have a score of 0.4763. However, there is variation in the scores within these tracts, with 34800 having 0.3746 and 31400 having 0.6038. This shows that economic opportunity is geographically driven in the Bronx.
+
 
